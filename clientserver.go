@@ -10,7 +10,6 @@ import (
 type ClientServer struct {
 	serverHandler
 	clientHandler
-	decoder *json.Decoder
 }
 
 // NewClientServer creates both client and server handling on the same
