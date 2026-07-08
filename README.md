@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/MJKWoolnough/jsonrpc/actions/workflows/go-checks.yml/badge.svg)](https://github.com/MJKWoolnough/jsonrpc/actions)
 [![Go Reference](https://pkg.go.dev/badge/vimagination.zapto.org/jsonrpc.svg)](https://pkg.go.dev/vimagination.zapto.org/jsonrpc)
-[![Go Report Card](https://goreportcard.com/badge/vimagination.zapto.org/jsonrpc)](https://goreportcard.com/report/vimagination.zapto.org/jsonrpc)
 
 --
     import "vimagination.zapto.org/jsonrpc"
