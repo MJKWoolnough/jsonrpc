@@ -1,5 +1,5 @@
 // Package jsonrpc implements simple JSON RPC client/server message handling systems.
-package jsonrpc // import "vimagination.zapto.org/jsonrpc"
+package jsonrpc
 
 import (
 	"encoding/json"
